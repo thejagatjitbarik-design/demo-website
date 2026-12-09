@@ -1,0 +1,9 @@
+{
+  "name": "clap-foundation-demo",
+  "version": "1.0.0",
+  "description": "CLAP Foundation static demo website server fallback for Render Web Service",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
